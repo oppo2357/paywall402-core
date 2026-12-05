@@ -1,5 +1,7 @@
 # paywall402-core
 
+[![CI](https://github.com/oppo2357/paywall402-core/actions/workflows/ci.yml/badge.svg)](https://github.com/oppo2357/paywall402-core/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core library for **x402 V2 (CAIP-2) HTTP 402 Payment Required** APIs and autonomous AI agent spending safety.
 
 - **Interactive Browser Studio (Try Live):** [PayWall402 Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/paywall402/?ref=github-paywall402-core)
