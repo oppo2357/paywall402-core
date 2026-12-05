@@ -1,0 +1,31 @@
+{
+  "name": "paywall402-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency TypeScript x402 V2 HTTP 402 paywall codec, atomic EIP-3009 nonce lock, and AI agent BudgetGuard",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "keywords": [
+    "x402",
+    "http-402",
+    "usdc",
+    "base",
+    "ai-agents",
+    "micropayments",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
